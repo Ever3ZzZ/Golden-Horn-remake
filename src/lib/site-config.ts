@@ -5,12 +5,12 @@
  */
 export const SITE = {
   name: "Goldenhorn Cafe & Bistro",
-  city: "Münnerstadt",
-  addressLine1: "Veit-Stoß-Straße 21",
-  addressLine2: "97702 Münnerstadt",
-  phoneDisplay: "097 335 240 958",
+  city: "Würzburg",
+  addressLine1: "Mainzer Straße 21",
+  addressLine2: "97084 Würzburg",
+  phoneDisplay: "068 096 241 958",
   /** Для ссылки tel: номер без пробелов */
-  phoneHref: "tel:097335240958",
+  phoneHref: "tel:068096241958",
   logo: "/assets/logo.png",
   openingHours: {
     closedDay: "Montag Ruhetag",
@@ -18,5 +18,5 @@ export const SITE = {
     pickup: "Täglich von 11:30 - 22:00 Uhr",
   },
   mapsEmbedUrl:
-    "https://www.google.com/maps?q=Goldenhorn%20Cafe%20%26%20Bistro%20Veit-Sto%C3%9F-Stra%C3%9Fe%2021%2097702%20M%C3%BCnnerstadt&output=embed",
+    "https://www.google.com/maps?q=Goldenhorn%20Cafe%20%26%20Bistro%20Mainzer%20Stra%C3%9Fe%2021%2097702%20Würzburg&output=embed",
 } as const;

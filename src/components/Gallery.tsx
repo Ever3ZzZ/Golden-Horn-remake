@@ -4,11 +4,11 @@ import type { GalleryPhoto } from "@/lib/types";
 
 /** Фотографии интерьера из public/assets/gallery */
 const PHOTOS: GalleryPhoto[] = [
-  { src: "/assets/gallery/kuchenvitrine.jpeg", alt: "Kuchenvitrine im Goldenhorn" },
-  { src: "/assets/gallery/dekoration.jpeg", alt: "Dekoration im Cafe" },
-  { src: "/assets/gallery/innenraum.jpeg", alt: "Innenraum mit Tischen" },
-  { src: "/assets/gallery/theke.jpeg", alt: "Thekenbereich" },
-  { src: "/assets/gallery/sitzbereich.jpeg", alt: "Sitzbereich im Goldenhorn" },
+  { src: "/assets/gallery/kuchenvitrine.jpeg", alt: "Kaffeetisch im Wintergarten" },
+  { src: "/assets/gallery/dekoration.jpeg", alt: "Burger und Beilagen auf einem Tisch" },
+  { src: "/assets/gallery/innenraum.jpeg", alt: "Moderner Café-Innenraum" },
+  { src: "/assets/gallery/theke.jpeg", alt: "Bar mit Getränken und Kaffeemaschine" },
+  { src: "/assets/gallery/sitzbereich.jpeg", alt: "Warmer Restaurantbereich mit Tischen" },
 ];
 
 /**

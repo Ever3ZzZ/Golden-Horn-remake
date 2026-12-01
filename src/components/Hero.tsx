@@ -3,10 +3,10 @@ import ReserveButton from "@/components/ReserveButton";
 
 /** Короткие факты под кнопками (часы работы и т.д.) */
 const HERO_FACTS: ReadonlyArray<{ label: string; value: string; description?: string }> = [
-  { label: "Heute", value: "09:00 - 22:00 Uhr" },
-  { label: "Montag", value: "Ruhetag" },
-  { label: "Abholung (Außer Montags)", value: "11:30 - 22:00 Uhr" },
-  { label: "Frühstückszeiten", value: "10:00 - 14:00 Uhr", description: "Dienstag bis Freitag" },
+  { label: "Heute", value: "08:00 - 20:00 Uhr" },
+  { label: "Dienstag", value: "Ruhetag" },
+  { label: "Abholung (Außer Montags)", value: "12:30 - 22:00 Uhr" },
+  { label: "Frühstückszeiten", value: "12:00 - 14:00 Uhr", description: "Dienstag bis Freitag" },
 ];
 
 /**
@@ -39,7 +39,7 @@ export default function Hero() {
 
       <div className="relative z-10 mx-auto flex w-full max-w-3xl flex-col items-center px-4 py-24 text-center text-paper sm:px-6">
         <p className="text-xs font-bold uppercase tracking-[0.25em] text-gold">
-          Cafe &amp; Bistro in Münnerstadt
+          Cafe &amp; Bistro in Würzburg
         </p>
         <h1
           id="hero-title"
